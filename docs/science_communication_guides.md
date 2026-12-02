@@ -33,4 +33,4 @@ Your Module 2 oral report is given **individually** with your instructor, and is
 
 Your Tech Report oral assessment is given **individually** with your instructor, during the Tech Report Assessment week (see [schedule](schedule)), and is approximately 10 minutes total: a short lightning talk from one slide, followed by a discussion.
 
-**[Placeholder: your instructor will share the detailed grading rubric before the assessment.]**
++ [Tech Report Oral Report Grading Rubric](images/TechReport-Oral-Report-Rubric.pdf){:target="_blank"}
