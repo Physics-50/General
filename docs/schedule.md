@@ -111,6 +111,6 @@
         <td bgcolor="#E6D9FF"><a href="science_communication_guides#tech-report-oral-assessment">Tech project oral report</a></td>
         <td bgcolor="#E6D9FF"><a href="science_communication_guides#tech-report-oral-assessment">Tech project oral report</a></td>
         <td bgcolor="#E6D9FF"><a href="science_communication_guides#tech-report-oral-assessment">Tech project oral report</a></td>
-    </tr>
-    </table>
+</tr>
+</table>
 
