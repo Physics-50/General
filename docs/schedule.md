@@ -66,9 +66,9 @@
     <tr>
         <td>9</td>
         <td>3/15</td>
-        <td SPRING BREAK</td>
-        <td SPRING BREAK</td>
-        <td SPRING BREAK</td>
+        <<td SPRING BREAK</td>
+        <<td SPRING BREAK</td>
+        <<td SPRING BREAK</td>
     </tr>       
     <tr>
         <td>10</td>
@@ -81,8 +81,8 @@
         <td>11</td>
         <td>3/29</td>
         <td bgcolor="#FFD5EC"><a href="science_communication_guides#module-2-oral-report">Module 2 oral report</a></td>
-        <td No class </td>
-        <td No class </td>
+        <<td No class </td>
+        <<td No class </td>
     </tr>
     <tr>
         <td>12</td>
