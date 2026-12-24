@@ -101,9 +101,9 @@
     <tr>
         <td>14</td>
         <td>4/19</td>
-       <td bgcolor="#E6D9FF"><a href="https://physics-50.github.io/General/science_communication_guides">Tech project, week 3</a></td>
         <td bgcolor="#E6D9FF"><a href="https://physics-50.github.io/General/science_communication_guides">Tech project, week 3</a></td>
-       <td bgcolor="#E6D9FF"><a href="https://physics-50.github.io/General/science_communication_guides">Tech project, week 3</a></td>
+        <td bgcolor="#E6D9FF"><a href="https://physics-50.github.io/General/science_communication_guides">Tech project, week 3</a></td>
+        <td bgcolor="#E6D9FF"><a href="https://physics-50.github.io/General/science_communication_guides">Tech project, week 3</a></td>
     </tr>
     <tr>
         <td>15</td>
