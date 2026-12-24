@@ -6,14 +6,14 @@
             <th>Monday</th>
             <th>Wednesday</th>
             <th>Thursday</th>
-        </tr>
+    </tr>
     <tr>
         <td>1</td>
         <td>1/18</td>
         <td>No class (MLK day)</td>
         <td bgcolor="#E2EFDA">Lab Intro <br/> <a href="data_analysis_guides">Uncertainty & error lesson</a></td>
         <td bgcolor="#E2EFDA">Lab Intro <br/> <a href="data_analysis_guides">Uncertainty & error lesson</a></td>
-            </tr>
+    </tr>
     <tr>
         <td>2</td>
         <td>1/25</td>        
@@ -111,6 +111,6 @@
         <td bgcolor="#E6D9FF"><a href="science_communication_guides#tech-report-oral-assessment">Tech project oral report</a></td>
         <td bgcolor="#E6D9FF"><a href="science_communication_guides#tech-report-oral-assessment">Tech project oral report</a></td>
         <td bgcolor="#E6D9FF"><a href="science_communication_guides#tech-report-oral-assessment">Tech project oral report</a></td>
-</tr>
+    </tr>
 </table>
 
