@@ -21,8 +21,8 @@
   - [Title IX Notification](#title-ix-notification)
 <!-- + [Online Resources](#online-resources) -->
 <!-- + [Gradescope Submissions](#gradescope-submissions) -->
-+ [Writing Center](#the-writing-center)
-+ [Accommodations, Wellness, Belonging, Title IX](#accommodations)
+<!-- + [Writing Center](#the-writing-center) -->
+<!-- + [Accommodations, Wellness, Belonging, Title IX](#accommodations) -->
 
 
 ## Instructors
