@@ -35,7 +35,7 @@ S. Gerbode (they/them) | gerbode@hmc.edu | Wednesday 3:15 & Thursday 3:15 | Keck
 
 ## Preamble
 
-By the end of this course you will be able to collect, analyze, and interpret real measured data in an ethical manner and draw meaningful conclusions from direct observations of the physical world. Toward that end, we hope that this course will provide you with specific skills but also with multiple opportunities to reflect on and refine your own experimental process and choices. Before each module you will learn relevant statistical techniques for analyzing data and quantifying uncertainty.  In each module you will first follow directions to become familiar with a new set of equipment and physical phenomena, and then use what you have learned to carry out careful measurements to determine a particular quantity or test a theory. In the Tech Report you will set your own experimental goals. At the end of each module you will communicate the results of your experiment and analysis in a short interactive oral report.
+By the end of this course you will be able to collect, analyze, and interpret real measured data in an ethical manner and draw meaningful conclusions from direct observations of the physical world. Toward that end, we hope that this course will provide you with specific skills but also with multiple opportunities to reflect on and refine your own experimental process and choices. Before each module you will learn relevant statistical techniques for analyzing data and quantifying uncertainty.  In each module you will first follow directions to become familiar with a new set of equipment and physical phenomena, and then use what you have learned to carry out careful measurements to determine a particular quantity or test a theory. In the Tech Project you will set your own experimental goals. At the end of each module you will communicate the results of your experiment and analysis in a short interactive oral report.
 
 
 In order to be successful in this course you should:
@@ -66,7 +66,7 @@ After the first week of class, and during mid-module weeks, you will have a shor
 + Thursday sections: post-lab checkpoints due Mondays at 10 pm
 + Friday sections: post-lab checkpoints due Tuesdays at 10 pm
 
-After Module 1, Module 2, and the Tech Report, instead of a written report you will give a short interactive oral report (approximately 10 minutes) to your instructor.  For Module 1, you and your lab partner give this oral report together with your instructor.  For Module 2 and the Tech Report, you give the oral report individually with your instructor.  These oral reports are scheduled during the Assessment week that follows each module (see [schedule](schedule)), when class time is set aside to meet with each pair or individual in your section.  See the [Science Communication Guides](science_communication_guides) for more detail on format and expectations.
+After Module 1, Module 2, and the Tech Project, instead of a written report you will give a short interactive oral report (approximately 10 minutes) individually with your instructor. These oral reports are scheduled either during or outside of regular classtime, following each module (see [schedule](schedule)). See the [Science Communication Guides](science_communication_guides) for more detail on format and expectations.
 
 ## Data Storage and Availability
 
@@ -125,7 +125,7 @@ Final grades will be determined as follows:
 + Oral Reports: 70%
     - 20% Module 1
     - 20% Module 2
-    - 25% Tech Report
+    - 25% Tech Project
     - +5% weighted to best report
 + Lab Citizenship: 10%
 <!--+ Pre and Post Course Surveys: 5%-->
