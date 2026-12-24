@@ -51,7 +51,7 @@
     </tr>
     <tr>
         <td>7</td>
-        <td>3/1/td>
+        <td>3/1</td>
         <td bgcolor="#FFD5EC"><a href="https://physics-50.github.io/Module-2/week1">Module 2, week 1</a></td>
         <td bgcolor="#FFD5EC"><a href="https://physics-50.github.io/Module-2/week2">Module 2, week 2</a></td>
         <td bgcolor="#FFD5EC"><a href="https://physics-50.github.io/Module-2/week2">Module 2, week 2</a></td>
