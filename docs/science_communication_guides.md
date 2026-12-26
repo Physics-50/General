@@ -6,7 +6,7 @@ The format is the same for all three: a short lightning talk from a single prese
 
 ## One-Slide Lightning Talk Template
 
-Every oral report begins with a two-minute lightning talk from a single slide. Use this template to build yours:
+Every oral report begins with a two-minute lightning talk from a single slide. We encourage you to use this template to build yours:
 
 + [One-Slide Lightning Talk Template (PowerPoint, .pptx)](images/One-Slide-Lightning-Talk-Template.pptx): **download this file and open it in PowerPoint** to create your slide.
 + [One-Slide Lightning Talk Template (PDF)](images/One-Slide-Lightning-Talk-Template.pdf){:target="_blank"}: the same template plus guidelines, instructions, and two worked examples, which you can read directly in your browser.
