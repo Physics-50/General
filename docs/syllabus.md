@@ -31,7 +31,7 @@ Name (pronouns) | Email | Sections  | Office Location | Office Hours
 -----------------| ------ |---------| -------------- | --------------
 S. Patel (she/her) | skpatel@g.hmc.edu | Monday 3:15 | Keck 1235 | TBD
 V. Sahakian (he/him) | sahakian@g.hmc.edu | Wednesday 12:40 & Thursday 12:40 | Keck 1229 | TBD
-S. Gerbode (they/them) | gerbode@hmc.edu | Wednesday 3:15 & Thursday 3:15 | Keck 1233 | TBD
+S. Gerbode (they/them) | gerbode@hmc.edu | Wednesday 3:15 & Thursday 3:15 | Keck 1233 | Tues 2:15-4 pm
 
 ## Preamble
 
