@@ -34,7 +34,7 @@ Homework for the Graphing and Fitting Lesson is included in Module 2 Checkpoint 
 
 
 
-## Experimental Design Lesson (Before Tech Report)
+## Experimental Design Lesson (Before Tech Project)
 + [Pre-Lab Reading: Experimental Design](DAG_experimental-design-prelab)
 + [During Lab: Experimental Design Activity](https://physics-50.github.io/Module-3/week1-during-lab)
 
