@@ -1,7 +1,7 @@
 # Experimental Design
 
 
-## Key Takeaways for your Tech Report
+## Key Takeaways for your Tech Project
 
 - **Do exploratory measurements first**: budget around 25% of your total lab time to exploratory measurements
 - Plan your main investigation around **one independent variable**, so that you can map out how your dependent variable depends on it with enough values to fit a function
@@ -28,11 +28,11 @@
 
 ### Why Experimental Design?
 
-So far in Physics 50, your experiments have been fairly structured. The question, the apparatus, and much of the procedure were given to you, and your job was to carry out the measurements carefully and quantify their uncertainty. The Tech Report is more open-ended. You will define your own question, decide what to vary and what to measure, and carry out a procedure to address that question efficiently and quantitatively. You need to do all of this within about six hours of lab time.
+So far in Physics 50, your experiments have been fairly structured. The question, the apparatus, and much of the procedure were given to you, and your job was to carry out the measurements carefully and quantify their uncertainty. The Tech Project is more open-ended. You will define your own question, decide what to vary and what to measure, and carry out a procedure to address that question efficiently and quantitatively. You need to do all of this within about six hours of lab time.
 
-That means that before your first Tech Report lab session, you are already making the decisions that determine whether your data can answer a scientific question at all. How you take your data matters at least as much as how you analyze it: no amount of careful fitting can rescue a data set that was taken in a way that cannot answer your question.
+That means that before your first Tech Project lab session, you are already making the decisions that determine whether your data can answer a scientific question at all. How you take your data matters at least as much as how you analyze it: no amount of careful fitting can rescue a data set that was taken in a way that cannot answer your question.
 
-This reading introduces some principles of experimental design that will help you plan your Tech Report investigation. It should take about 35 minutes, including about 15 minutes for two short outside readings: a news article on spotting dubious claims, and a (deliberately flawed) research paper. In class, you will put these principles into practice using the solar panel apparatus and instructions from [Experimental Design During Lab](https://physics-50.github.io/Module-3/week1-during-lab){:target="_blank"}. This also gives you first-hand familiarity with the solar panel setup in case you would like to use it for your Tech Report investigation.
+This reading introduces some principles of experimental design that will help you plan your Tech Project investigation. It should take about 35 minutes, including about 15 minutes for two short outside readings: a news article on spotting dubious claims, and a (deliberately flawed) research paper. In class, you will put these principles into practice using the solar panel apparatus and instructions from [Experimental Design During Lab](https://physics-50.github.io/Module-3/week1-during-lab){:target="_blank"}. This also gives you first-hand familiarity with the solar panel setup in case you would like to use it for your Tech Project investigation.
 
 ### What Can Go Wrong?
 
@@ -182,7 +182,7 @@ A few habits make this exploration efficient:
 + **Estimate the answer first.** Before you take any data, make a back-of-the-envelope estimate of the result you expect. If your first measurement is far from your estimate, find out why before going further.
 + **Do a quick, rough version of the whole experiment.** Set your independent variable to a few widely spaced values, take one reading at each, and run them all the way through your analysis. This tells you whether the effect you are looking for is large enough to see, what range of your independent variable is interesting, and which parts of your procedure are slow or unreliable.
 + **Change things you think should _not_ matter,** such as the angle of the diffraction grating or which part of the grating the laser passes through, as you did in Module 2, and see whether your results change. Anything that does matter must be controlled, or accounted for, in your careful measurements.
-+ **Budget your time.** A good rule of thumb is to spend only about a quarter of your resources on a first experiment, keeping the rest for careful measurements and the follow-up runs you will almost certainly need. For the six hours of Tech Report lab sessions, plan to finish your exploration in roughly the first 90 minutes.
++ **Budget your time.** A good rule of thumb is to spend only about a quarter of your resources on a first experiment, keeping the rest for careful measurements and the follow-up runs you will almost certainly need. For the six hours of Tech Project lab sessions, plan to finish your exploration in roughly the first 90 minutes.
 
 ### Choosing the Range of Your Independent Variable
 
@@ -219,7 +219,7 @@ A better plan uses about five values spread across most of the range you can mea
 
 ### One Variable at a Time vs. Factorial Designs
 
-In Physics 50, we have been teaching you to change **_one variable at a time_**: change your independent variable while holding everything else constant, then (if you want to study a second variable) go back and vary that one while holding the first constant. This is the approach we recommend for your Tech Report, because it produces data that are easy to interpret. Any change in your dependent variable can be attributed to the one thing you changed, and you can plot and fit your results as a function of a single variable.
+In Physics 50, we have been teaching you to change **_one variable at a time_**: change your independent variable while holding everything else constant, then (if you want to study a second variable) go back and vary that one while holding the first constant. This is the approach we recommend for your Tech Project, because it produces data that are easy to interpret. Any change in your dependent variable can be attributed to the one thing you changed, and you can plot and fit your results as a function of a single variable.
 
 But changing one variable at a time has a blind spot. A classic example comes from agriculture, where many of the methods of experimental design were first developed: adding fertilizer can greatly increase a crop's yield when the plants get enough water, but fertilizer does very little when they do not get enough water. A one-variable-at-a-time experiment done in a dry field would conclude that fertilizer hardly matters:
 
@@ -239,7 +239,7 @@ They also have disadvantages:
 + **The number of runs grows rapidly** as you add variables or levels.
 + **They are harder to set up and to display,** especially if one of the variables is hard to change.
 
-**For your Tech Report,** plan your main investigation around one independent variable, so that you can map out how your dependent variable depends on it with enough values to fit a function. A small 2×2 factorial check is a good tool in two situations: (i) during exploration, when you want to find out quickly which of several variables matter, and (ii) when you suspect that a second variable might change the effect you are studying.
+**For your Tech Project,** plan your main investigation around one independent variable, so that you can map out how your dependent variable depends on it with enough values to fit a function. A small 2×2 factorial check is a good tool in two situations: (i) during exploration, when you want to find out quickly which of several variables matter, and (ii) when you suspect that a second variable might change the effect you are studying.
 
 Lesson check: In Module 1, suppose you find that placing your ruler 1 cm behind the plane of the levitated beads, instead of in the same plane, changes your measured wavelength by about 5% when your camera is 20 cm from the beads. Can you conclude that the same 1 cm misplacement would change your result by 5% if the camera were 50 cm away? How could you find out with only a few extra photos?
 
@@ -296,7 +296,7 @@ Those five photos share the same beads, the same ruler placement, and the same c
 
 ### Planning Your Investigation
 
-Before you start taking careful data for your Tech Report, you should be able to answer these questions:
+Before you start taking careful data for your Tech Project, you should be able to answer these questions:
 
 1. **What do you want to test?** State a specific question that can be answered quantitatively in the time you have.
 2. **What will you change, and what will you measure?** Identify your independent and dependent variables.
